@@ -1,0 +1,59 @@
+:root {
+    --primary: #2C3E50;
+    --secondary: #18BC9C;
+    --accent: #F39C12;
+}
+
+body { font-family: Arial, sans-serif; scroll-behavior: smooth; }
+
+.navbar { background: rgba(44, 62, 80, 0.98) !important; backdrop-filter: blur(10px); }
+
+.hero {
+    background: linear-gradient(rgba(44,62,80,0.75), rgba(44,62,80,0.75)), url('https://images.unsplash.com/photo-1583337130417-3346a1be7dee') center/cover no-repeat;
+    min-height: 100vh;
+}
+
+.hero-image { max-height: 500px; object-fit: cover; box-shadow: 0 20px 40px rgba(0,0,0,0.3); }
+
+.btn-accent {
+    background: var(--accent);
+    border: none;
+    color: white;
+}
+.btn-accent:hover { transform: translateY(-5px); background: #e67e22; }
+
+.service-card, .team-card {
+    transition: all 0.4s ease;
+}
+.service-card:hover, .team-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.15) !important;
+}
+
+.team-img {
+    width: 160px; height: 160px; object-fit: cover;
+    border: 6px solid var(--secondary);
+}
+
+.testimonial-card {
+    border: 3px solid transparent;
+    animation: rainbow 8s linear infinite;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+@keyframes rainbow {
+    0% { border-color: #ff0000; }
+    20% { border-color: #ffff00; }
+    40% { border-color: #00ff00; }
+    60% { border-color: #00ffff; }
+    80% { border-color: #0000ff; }
+    100% { border-color: #ff00ff; }
+}
+
+.heart-pulse { animation: heartbeat 1.8s infinite; }
+@keyframes heartbeat { 0%,100% { transform: scale(1); } 50% { transform: scale(1.15); } }
+
+.contact-info {
+    background: linear-gradient(135deg, var(--primary), #34495E);
+    color: white;
+}
